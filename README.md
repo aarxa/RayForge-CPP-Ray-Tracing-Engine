@@ -9,9 +9,9 @@ The project focuses on core rendering systems: geometric intersections, scene-gr
 
 - Builds full scenes from a directive-based scene description format (`#camera`, `#light_*`, `#shape_*`, `#ray_file`, `#static_affine`, etc.).
 - Supports multiple primitives and composite geometry:
-  - `sphere`, `triangle`, `cone`, `cylinder`, `torus`, `box`
-  - scene composition via `union`, `intersection`, `difference`
+  - `sphere`, `triangle`, `cone`, `cylinder`, `torus`
   - file instancing and affine transforms
+- Not implemented yet: the `box` primitive and CSG composition (`union`, `intersection`, `difference`). The course framework parses them, but their intersection code is still a stub.
 - Implements three light types:
   - point lights (distance attenuation)
   - directional lights (parallel, no attenuation)
